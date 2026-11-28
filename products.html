@@ -28,6 +28,7 @@
     .brand { display:flex; align-items:center; gap:13px; text-decoration:none; min-width:0; }
     .brand img { width:72px; height:72px; object-fit:contain; border-radius:50%; mix-blend-mode:multiply; }
     .brand-name { font-family:var(--serif); font-size:clamp(1.2rem, 2.5vw, 1.8rem); line-height:1.1; letter-spacing:-.03em; }
+    .brand-name, .brand-sub { display:block; }
     .brand-sub { color:var(--muted); font-size:.68rem; letter-spacing:.18em; text-transform:uppercase; margin-top:5px; }
     nav { display:flex; align-items:center; gap:28px; }
     nav a { text-decoration:none; font-size:.88rem; color:#514941; }
@@ -89,6 +90,15 @@
     footer { background:#3e5149; color:#f7f0e8; padding:28px max(5vw,24px); display:flex; justify-content:space-between; gap:20px; align-items:center; font-size:.8rem; }
     footer a { color:#f7f0e8; text-decoration:none; }
     .footer-links { display:flex; gap:20px; }
+    nav a { white-space:nowrap; }
+    @media (max-width: 1080px) {
+      .site-header { position:relative; }
+      .menu-toggle { display:block; }
+      nav { display:none; position:absolute; top:100%; left:0; right:0; z-index:5; padding:18px 22px 22px; background:var(--paper); border-bottom:1px solid var(--line); flex-direction:column; align-items:stretch; gap:15px; }
+      nav.open { display:flex; }
+      nav a { padding:5px 0; }
+      .nav-cta { text-align:center; }
+    }
     @media (max-width: 1100px) {
       .product-grid--four { grid-template-columns:repeat(2,1fr); max-width:900px; }
     }
@@ -143,6 +153,7 @@
       <a href="products.html" aria-current="page">All products</a>
       <a href="index.html#about">Our approach</a>
       <a href="https://www.facebook.com/p/Dancing-Bears-Tea-Company-61575950221086/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/dancingbearstea/" target="_blank" rel="noopener">Instagram</a>
       <a class="nav-cta" href="https://www.etsy.com/shop/DancingBearsTea" target="_blank" rel="noopener">Shop on Etsy ↗</a>
     </nav>
   </header>
@@ -414,6 +425,7 @@
     <div class="footer-links">
       <a href="https://www.etsy.com/shop/DancingBearsTea" target="_blank" rel="noopener">Etsy</a>
       <a href="https://www.facebook.com/p/Dancing-Bears-Tea-Company-61575950221086/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/dancingbearstea/" target="_blank" rel="noopener">Instagram</a>
     </div>
   </footer>
   <script>
