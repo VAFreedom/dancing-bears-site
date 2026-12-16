@@ -3,9 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore the loose-leaf tea blends of Dancing Bears Tea Co.">
+  <meta name="description" content="Dancing Bears Tea Co. is a family-owned shop in the Shenandoah Valley crafting organic loose-leaf tea blends.">
   <meta name="theme-color" content="#f5eee7">
-  <title>Dancing Bears Tea Co. | A little wonder in every cup</title>
+  <link rel="canonical" href="https://dancingbearstea.com/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dancing Bears Tea Co.">
+  <meta property="og:title" content="Dancing Bears Tea Co. | Loose-leaf tea from the Shenandoah Valley">
+  <meta property="og:description" content="Family-owned loose-leaf tea blends crafted in the Shenandoah Valley. Explore organic teas from Dancing Bears Tea Co.">
+  <meta property="og:url" content="https://dancingbearstea.com/">
+  <meta property="og:image" content="https://dancingbearstea.com/images/logo.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Dancing Bears Tea Co.","url":"https://dancingbearstea.com/","logo":"https://dancingbearstea.com/images/logo.png","description":"Family-owned small business crafting organic loose-leaf tea blends in the Shenandoah Valley.","sameAs":["https://www.facebook.com/p/Dancing-Bears-Tea-Company-61575950221086/","https://www.instagram.com/dancingbearstea/"]}
+  </script>
+  <title>Dancing Bears Tea Co. | Loose-leaf tea from the Shenandoah Valley</title>
   <style>
     :root {
       --cream: #f5eee7;
@@ -89,7 +103,18 @@
     .closing p { color:#5c6e68; margin:0 0 22px; }
     footer { background:#3e5149; color:#f7f0e8; padding:28px max(5vw,24px); display:flex; justify-content:space-between; gap:20px; align-items:center; font-size:.8rem; }
     footer a { color:#f7f0e8; text-decoration:none; }
-    .footer-links { display:flex; gap:20px; }
+    .footer-links { display:flex; gap:20px; align-items:center; }
+
+    .social-link { display:inline-flex; align-items:center; justify-content:center; width:28px; height:28px; }
+    .social-link svg { display:block; }
+    nav .social-link { color:#514941; }
+    nav .social-link:hover { color:var(--sage-dark); }
+    .about-us { display:grid; grid-template-columns: .9fr 1.1fr; max-width:1180px; margin:0 auto; padding:20px 28px 82px; gap:64px; align-items:start; }
+    .about-us-photo img { width:100%; height:auto; display:block; }
+    .about-us-copy .eyebrow { color:var(--sage-dark); }
+    .about-us-copy h2 { font-size:clamp(2rem, 3.6vw, 3rem); line-height:1.1; margin:0 0 18px; }
+    .about-us-copy p { color:var(--muted); font-family:var(--serif); font-size:1.08rem; margin:0 0 14px; }
+    .about-us-copy p strong { color:var(--ink); font-weight:700; }
     nav a { white-space:nowrap; }
     @media (max-width: 1080px) {
       .site-header { position:relative; }
@@ -137,6 +162,8 @@
       .story-logo { min-height:240px; }
       .story-logo img { width:220px; }
       footer { flex-direction:column; text-align:center; }
+
+      .about-us { grid-template-columns:1fr; gap:28px; padding:8px 24px 58px; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *, *:before, *:after { transition:none !important; } }
   </style>
@@ -152,8 +179,9 @@
       <a href="#teas">Explore the teas</a>
       <a href="products.html">All products</a>
       <a href="#about">Our approach</a>
-      <a href="https://www.facebook.com/p/Dancing-Bears-Tea-Company-61575950221086/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/dancingbearstea/" target="_blank" rel="noopener">Instagram</a>
+      <a href="#about-us">About us</a>
+      <a class="social-link" href="https://www.facebook.com/p/Dancing-Bears-Tea-Company-61575950221086/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg></a>
+      <a class="social-link" href="https://www.instagram.com/dancingbearstea/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8zm8.2 1.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></a>
       <a class="nav-cta" href="https://www.etsy.com/shop/DancingBearsTea" target="_blank" rel="noopener">Shop</a>
     </nav>
   </header>
@@ -245,6 +273,22 @@
       </div>
     </section>
 
+    <section class="about-us" id="about-us">
+      <div class="about-us-photo">
+        <img src="images/about-phil-rachel.jpg" alt="Rachel and Philip Haddad holding Dancing Bears Tea mugs" width="768" height="576">
+      </div>
+      <div class="about-us-copy">
+        <p class="eyebrow">About us</p>
+        <h2>From our family to yours.</h2>
+        <p>Dancing Bears Tea Company began with a simple search for something better.</p>
+        <p>In 2021, after realizing that coffee was exacerbating her health issues, Rachel Haddad began exploring alternatives that were just as delicious and satisfying. What started as fun experimentation in her home kitchen soon grew into a passion for creating unique tea blends.</p>
+        <p>In 2025, Rachel and her husband, Philip, decided it was time to bring those blends to others. With Rachel's love of tea paired with Phil's background in sales, Dancing Bears Tea Company was born.</p>
+        <p>Today, we're proud to be a family-owned small business crafting organic, high-quality loose leaf tea blends right here in the Shenandoah Valley. Our collection includes more than a dozen blends, with something for every kind of tea drinker, from delicate white teas and refreshing greens to rich oolongs, comforting black teas, and several naturally caffeine-free herbal blends.</p>
+        <p><strong>We believe good tea starts with good ingredients.</strong> That's why we're committed to sourcing organic, high-quality ingredients that we'd feel just as good serving to our own family. If it's not good enough for our family, it's not good enough for our customers.</p>
+        <p>From our family to yours, thank you for being part of our story! We're glad you're here.</p>
+      </div>
+    </section>
+
     <section class="closing">
       <h2>Ready for your next cup?</h2>
       <p>Explore the full collection at Dancing Bears Tea Co.</p>
@@ -255,9 +299,8 @@
   <footer>
     <span>© <span id="year"></span> Dancing Bears Tea Co.</span>
     <div class="footer-links">
-      <a href="https://www.etsy.com/shop/DancingBearsTea" target="_blank" rel="noopener">Etsy</a>
-      <a href="https://www.facebook.com/p/Dancing-Bears-Tea-Company-61575950221086/" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/dancingbearstea/" target="_blank" rel="noopener">Instagram</a>
+      <a class="social-link" href="https://www.facebook.com/p/Dancing-Bears-Tea-Company-61575950221086/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg></a>
+      <a class="social-link" href="https://www.instagram.com/dancingbearstea/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8zm8.2 1.3a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2zM12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg></a>
     </div>
   </footer>
   <script>
